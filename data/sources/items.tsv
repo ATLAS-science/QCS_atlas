@@ -1,0 +1,3 @@
+# One row per programme item of QCS. Read by tools/import_items.py.
+year	kind	title	people	source
+2027	talk	Organizing committee	Frank Mueller [general chair]#46/2933-1;Robert Wille [program chair]#98/1744;Kaitlin N. Smith [publicity and web chair]#201/5063;Jonathan M. Baker [finance chair]#234/9143;Matthieu R. Bloch [local chair]#36/10963;Moinuddin K. Qureshi [local chair]#60/6934	https://sites.google.com/view/qcs2027/qcs-committees
