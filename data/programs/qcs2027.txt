@@ -1,0 +1,6 @@
+# QCS 2027, held with FCRC 2027
+# source: https://sites.google.com/view/qcs2027/qcs-committees (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: no sessions or session chairs yet.
+# GAP: talks only, the programme names no papers.
+@talk Organizing committee | Frank Mueller {Frank Mueller Dblpegxcjddyb} [general chair]; Robert Wille {Robert Wille Dblpjixbhee} [program chair]; Kaitlin N. Smith {Kaitlin N. Smith Dblpcabxfagd} [publicity and web chair]; Jonathan M. Baker {Jonathan M. Baker Dblpcdexjbed} [finance chair]; Matthieu R. Bloch {Matthieu R. Bloch Dblpdgxbajgd} [local chair]; Moinuddin K. Qureshi {Moinuddin K. Qureshi Dblpgaxgjde} [local chair]

@@ -1,0 +1,23 @@
+# Settings of the QCS atlas. Read by tools/build_atlas.py.
+id: qcs
+short: "QCS"
+name: "ACM SIGARCH International Conference on Quantum Computing and Systems"
+edition_word: conference
+repo: https://github.com/ATLAS-science/QCS_atlas
+site: https://atlas-science.github.io/QCS_atlas/
+intro: >-
+  Every circle is a person who takes part in QCS, a conference on quantum computers as whole systems: the machine,
+  the programs that run on it, and the tools that turn a program into steps the machine can do.
+  QCS 2027 is planned for June 10-11, 2027 in Atlanta, together with FCRC 2027. It has not taken place yet, and
+  we found no earlier meeting of this conference, so for now the map shows only its organizers.
+  A line joins two people who wrote a paper together at this conference; a thicker line means more joint papers.
+  A dashed line joins people who did something together without a paper: for now, the organizing committee.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers, the programme and the speakers of 2027, which the conference has not published yet.
+talks_note: >-
+  Keynotes, talks and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.
